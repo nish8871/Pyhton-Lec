@@ -1,0 +1,11 @@
+name,age,marks,Result
+Amit,21,78,Y
+Riya,,85,Y
+Karan,22,,N
+Priya,20,90,Y
+,23,72,Y
+Neha,21,,N
+Rahul,24,60,N
+Simran,,95,Y
+Arjun,20,70,Y
+Anita,19,82,Y

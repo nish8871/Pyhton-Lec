@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Syllabus Table</title>
+</head>
+<body>
+    <h1>Syllabus Data</h1>
+
+    <table border="1" cellpadding="8">
+        <tr>
+            <th>SL No</th>
+            <th>Topic</th>
+            <th>Module</th>
+        </tr>
+
+        {% for row in syllabus %}
+        <tr>
+            <td>{{ row[0] }}</td>
+            <td>{{ row[1] }}</td>
+            <td>{{ row[2] }}</td>
+        </tr>
+        {% endfor %}
+    </table>
+
+</body>
+</html>

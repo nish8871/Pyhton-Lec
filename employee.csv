@@ -1,0 +1,11 @@
+id,name,age,city,join_date,quantity,price
+1,John ,25,New York,2021-05-10,2,300
+2,jenny, ,Los Angeles,2021-06-12,1,250
+3,Mark,30, new york ,2021/07/20,3,400
+4,Sara,,Chicago,2021-08-05,2,350
+5,John,25,New York,2021-05-10,2,300
+6,Chris,28,Mumbai,,1,450
+7,  Linda,34,Delhi,2021-09-10, ,500
+8,David,29,London,2021-10-15,3,
+9,,31,Bengaluru,2021-11-20,2,550
+10,Nancy,27,Delhi,2021-12-25,2,480

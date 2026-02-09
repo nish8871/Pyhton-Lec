@@ -1,0 +1,12 @@
+id,name,age,country,gender,income,Married
+1,John Doe,29,USA,Male,55000,yes
+1,John Doe,29,USA,Male,55000,no
+2,Jane Smith,,Canada,Female,62000,yes
+3,Alex,,USA,Unknown,47000,no
+4,Maria Garcia,34,Spain,Female,yes
+5,Li Wei,27,China,Male,51000,no
+6,,45,India,Female,73000,no
+7,Ahmed Khan,38,,Male,68000,yes
+8,Rachel Lee,29,USA,Female,62000,yes
+9,Carlos Ruiz,,Mexico,Male,45000,yes
+10,Emily Davis,31,USA,,58000,yes
